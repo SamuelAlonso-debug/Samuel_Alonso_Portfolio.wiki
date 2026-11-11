@@ -10,7 +10,7 @@ Each phase is a [milestone](https://github.com/SamuelAlonso-debug/Samuel_Alonso_
 | F5 QA and launch       | Manual a11y (keyboard, NVDA), cross-browser, copy edit, DNS (DNSSEC, CAA, DMARC), GitHub/LinkedIn alignment same day      | Pending                                                        |
 | F6 Post-launch         | 30-day review, HSTS preload, uptime monitor, quarterly content plan                                                       | Pending                                                        |
 
-**Now:** F2 and F4 in parallel. F1 owner tasks run outside the repo.
+**Now:** F2 and F4 in parallel. F1 owner tasks run outside the repo. Until real content arrives, the home uses sample content from `src/samples/`; launch (#50) deletes it.
 
 ## Owner tasks outside the repo
 
@@ -24,6 +24,8 @@ No issues. Each one unblocks the repo work in brackets.
 | F1    | 3–5 testimonials with written consent                 | Cases (#28), testimonials   |
 | F1    | Anonymized process artifacts with written approval    | Case evidence (#28)         |
 | F1    | SEA demo video with fake data, captions ES/EN         | SEA case evidence (#28)     |
+| F1    | Real product screenshots (SEA, MiniKernel, incident)  | Home hero wall (#63)        |
+| F1    | Final headline and statement copy ES/EN               | Home hero (#63)             |
 | F2    | 5-second test, 5–8 people                             | Design decision (#35)       |
 | F5    | DNS hardening: DNSSEC, CAA, SPF, DKIM, DMARC          | Launch                      |
 | F5    | GitHub and LinkedIn profiles aligned on launch day    | Launch                      |
