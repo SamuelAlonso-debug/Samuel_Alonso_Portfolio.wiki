@@ -4,7 +4,7 @@ How to write cases, request testimonials and anonymize artifacts. Rule: "results
 
 - Concrete over clever. Active voice, short sentences.
 - Every number has context (before, after, period), a reproducible method and Samuel's role ("led", "contributed").
-- Banned: vanity counters ("50+ projects"), skill percentage bars, logos without permission, stock photos, AI-generated images of people.
+- Banned: vanity counters ("50+ projects"), skill percentage bars, logos without permission, stock photos, AI-generated images of people, personal photos of the owner.
 - No filler: "passionate", "innovative solutions", "synergy", "ninja".
 - Promise only what can be delivered (e.g. no response time that is not guaranteed).
 - English is written natively, not translated literally, and reviewed by a fluent speaker.

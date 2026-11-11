@@ -38,20 +38,20 @@ No business metrics from employment. A published number must be reproducible by 
 
 ## Design principles
 
-Direction "spec sheet" (ficha técnica). See [Spec sheet design direction](Spec-sheet-design-direction).
+Direction "scroll story": the person and the work lead, told as one continuous story on native scroll. See [Scroll story design direction](Scroll-story-design-direction).
 
-| Principle        | Rule                                                                                                                                                                                |
-| ---------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| True data        | Every element carries a fact. Nothing decorative                                                                                                                                    |
-| Structure        | Left-aligned 12-column grid. ≥1024 px: spec rail (4 cols) + narrative (8 cols). Mobile: full spec sheet first, no accordions. ≤68ch                                                 |
-| No generic looks | Rejected: editorial hairlines, cream + serif + terracotta, dark control room + acid green, blueprint, SaaS gradients/bento/glass                                                    |
-| Color            | Cool neutrals, petrol accent, OKLCH tokens, light and dark. No pure gray, no cream. Status colors only for real states, with shape + label (WCAG 1.4.1). Theme: system, light, dark |
-| Type             | A: Schibsted Grotesk + IBM Plex Mono (metadata only). B: Atkinson Hyperlegible Next + Mono. Fluid `clamp()` scale, balanced headings                                                |
-| Shape            | Radius 4–6 px where needed. Cards only for separate objects                                                                                                                         |
-| Motion           | One orchestrated moment (diagram edges in sequence). Native View Transitions. Respect `prefers-reduced-motion`. No scroll-jacking                                                   |
-| Diagrams         | Inline SVG, `currentColor`, labeled arrows, before/after as a difference, `figure` + `figcaption` + `aria-label`                                                                    |
-| Numbers          | No vanity KPI tiles. A reproducible number carries context, method and link                                                                                                         |
-| Photography      | Carries place (Querétaro), not the UI                                                                                                                                               |
+| Principle        | Rule                                                                                                                                                                                                                                                                      |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| True data        | Every element carries a fact. Product screens show real flows; sample data is marked until real content replaces it                                                                                                                                                       |
+| Structure        | Home: full-screen scenes. Case pages: left-aligned 12-column grid, facts first, ≤68ch. Mobile: scenes stack, no horizontal track                                                                                                                                          |
+| No generic looks | Rejected: documentation kit (title blocks, numbered balloons, mono labels, hairline tables), imposed metaphors, editorial hairlines, cream + serif + terracotta, dark control room + acid green, blueprint, SaaS gradients/bento/glass                                    |
+| Color            | Ink, paper and petrol as full color fields. OKLCH tokens, light and dark paper. No pure gray, no cream. Amber only for the primary action, one per view. Status colors only for real states, ≥15° from amber, with shape + label (WCAG 1.4.1). Theme: system, light, dark |
+| Type             | A: Schibsted Grotesk + IBM Plex Mono (inside product screens only). B: Atkinson Hyperlegible Next + Mono. Fluid `clamp()` scale, balanced headings                                                                                                                        |
+| Shape            | Radius 8 / 12 / 20 / 28 px and pills. Outer radius = inner radius + padding. Shadows for elevation, borders for structure                                                                                                                                                 |
+| Motion           | One continuous story on native scroll: pinned scenes and scrubbed transforms, no scroll-jacking. Transform, opacity and clip-path only. UI ≤300 ms ease-out, press 0.96. Native View Transitions. `prefers-reduced-motion`: no pinning or scrubbing, final states         |
+| Diagrams         | Inline SVG, `currentColor`, labeled arrows, before/after as a difference, `figure` + `figcaption` + `aria-label`                                                                                                                                                          |
+| Numbers          | No vanity KPI tiles. A reproducible number carries context, method and link                                                                                                                                                                                               |
+| Photography      | No personal photos. Identity comes from the name, the work and live true data (local time, working hours)                                                                                                                                                                 |
 
 ## Budgets
 

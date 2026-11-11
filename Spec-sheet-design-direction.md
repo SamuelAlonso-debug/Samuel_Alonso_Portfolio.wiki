@@ -1,6 +1,8 @@
-| Status                             | Area   | Date       |
-| ---------------------------------- | ------ | ---------- |
-| Proposed · decided by the F2 spike | Design | 2026-11-11 |
+| Status                                                                       | Area   | Date       |
+| ---------------------------------------------------------------------------- | ------ | ---------- |
+| Superseded by [Scroll story design direction](Scroll-story-design-direction) | Design | 2026-11-11 |
+
+The owner rejected this direction after the first prototype: it read as AI-made and showed neither the person nor the work. Kept as a record.
 
 ## Requirement
 

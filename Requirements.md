@@ -26,11 +26,12 @@ New or changed requirements start as an issue with the **Requirement** form. The
 
 ## Content and design
 
-| Requirement                                                    | Summary                                              | Status                             |
-| -------------------------------------------------------------- | ---------------------------------------------------- | ---------------------------------- |
-| [Verifiable evidence for cases](Verifiable-evidence-for-cases) | The build rejects a case without evidence or consent | Accepted                           |
-| [Brand theme with Tailwind](Brand-theme-with-Tailwind)         | Tailwind 4 with the theme reset to brand tokens      | Accepted                           |
-| [Spec sheet design direction](Spec-sheet-design-direction)     | Spec sheet layout, petrol accent, A/B type spike     | Proposed · decided by the F2 spike |
+| Requirement                                                    | Summary                                                        | Status                                        |
+| -------------------------------------------------------------- | -------------------------------------------------------------- | --------------------------------------------- |
+| [Verifiable evidence for cases](Verifiable-evidence-for-cases) | The build rejects a case without evidence or consent           | Accepted                                      |
+| [Brand theme with Tailwind](Brand-theme-with-Tailwind)         | Tailwind 4 with the theme reset to brand tokens                | Accepted                                      |
+| [Scroll story design direction](Scroll-story-design-direction) | Person and work first, continuous scroll story, A/B type spike | Accepted by the owner · 5-second test pending |
+| [Spec sheet design direction](Spec-sheet-design-direction)     | First F2 direction                                             | Superseded                                    |
 
 ## Quality and process
 
