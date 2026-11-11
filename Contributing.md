@@ -1,6 +1,6 @@
 ## Workflow
 
-1. **Issue.** Open one with a form: Feature, Bug, Chore or Requirement. Blank issues are disabled. Set labels and milestone.
+1. **Issue.** Only for work that changes the repo. Open one with a form: Feature, Bug, Chore or Requirement. Blank issues are disabled. Set labels and milestone.
 2. **Branch** from `main`: `<type>/<issue>-<slug>`, e.g. `feat/39-contact-form`.
 3. **Pull request** from the template. Link the issue (`Closes #39`). Copy labels and milestone.
 4. **Merge** by squash when every required check is green. The branch is deleted on merge.

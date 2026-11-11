@@ -1,6 +1,6 @@
-| Status                                        | Area   | Date       |
-| --------------------------------------------- | ------ | ---------- |
-| Accepted by the owner · 5-second test pending | Design | 2026-11-11 |
+| Status                                                     | Area   | Date       |
+| ---------------------------------------------------------- | ------ | ---------- |
+| v3 prototype approved by the owner · 5-second test pending | Design | 2026-11-11 |
 
 Supersedes [Spec sheet design direction](Spec-sheet-design-direction).
 
@@ -13,7 +13,7 @@ The person and the work lead. One continuous story on native scroll: who Samuel 
 | Hero         | Giant name over a wall of real product screens. The wall closes into a window, the name docks top-left, the copy fades out and reappears under it | Final state. Phones: one screen, relocated by fade |
 | Statement    | One sentence lights up word by word. Dimmed words keep ≥3:1                                                                                       | Fully lit                                          |
 | Cases        | Vertical scroll drives a horizontal track. "Read the case" grows the screen into the case page (View Transitions)                                 | Vertical list                                      |
-| About        | 24-hour dial: Querétaro time and working hours. The arc draws and the hand sweeps once                                                            | Static dial                                        |
+| About        | 24-hour dial: Querétaro time and working hours (Mon–Fri 9:00–18:00). The arc draws and the hand sweeps once                                       | Static dial                                        |
 | How I work   | Petrol field. Engagement rows enter once: opacity, 4 px blur, 24 px                                                                               | Visible                                            |
 | Testimonials | One quote leaves as the next arrives                                                                                                              | Stacked                                            |
 | Contact      | Ink field rises with a curve that flattens. Magnetic call button                                                                                  | No curve                                           |
@@ -22,6 +22,7 @@ The person and the work lead. One continuous story on native scroll: who Samuel 
 - **Type:** A/B spike unchanged. Display weights 650–700 with negative tracking. Mono only inside product screens.
 - **Shape:** radius 8 / 12 / 20 / 28 px and pills. Product screens: 1 px edge + layered shadow.
 - **Motion:** transform, opacity and clip-path only. Press 0.96 in 150 ms. UI ≤300 ms, ease-out. Scroll scenes are smoothed, never scroll-jacked. `prefers-reduced-motion`: no pinning or scrubbing, final states.
+- **Scroll length:** pinned scenes run 15% faster than the v3 prototype (owner request). Run = prototype run ÷ 1.15: hero 113 vh, statement 96 vh, testimonials 113 vh, cases (track overflow + 15 vh) ÷ 1.15. Scene height = run + 100 vh.
 - **No personal photos.** Identity comes from the name, the work and live true data (local time, working hours).
 
 ## Rationale

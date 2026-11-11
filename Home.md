@@ -12,5 +12,5 @@ Bilingual (ES/EN) portfolio of Samuel Alonso, software engineer. Static Astro si
 
 ## Tracking
 
-- [Issues](https://github.com/SamuelAlonso-debug/Samuel_Alonso_Portfolio/issues): one per task.
+- [Issues](https://github.com/SamuelAlonso-debug/Samuel_Alonso_Portfolio/issues): one per repo change. Owner tasks outside the repo live in the [Roadmap](Roadmap).
 - [Milestones](https://github.com/SamuelAlonso-debug/Samuel_Alonso_Portfolio/milestones): one per phase.
