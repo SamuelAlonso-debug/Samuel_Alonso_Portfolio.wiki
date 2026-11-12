@@ -24,10 +24,9 @@ No business metrics from employment. A published number must be reproducible by 
 ## Working principles
 
 1. **English only** in code, comments, commits, PRs, issues and this Wiki. UI copy stays bilingual.
-2. **No tool attribution** in commits, PRs, code or docs: no `Co-Authored-By` trailers for tools, no "Generated with" lines.
-3. **Terse writing.** Lead with the point. One idea per sentence. Keep negations, numbers, units, paths and code exact.
-4. **Conventional Commits.** One-line subject `type(scope): summary`. Body only when the why is not obvious.
-5. **Minimum code that works.** First rung that holds: not needed → already in the codebase → standard library → platform feature → installed dependency → one line → smallest implementation.
+2. **Terse writing.** Lead with the point. One idea per sentence. Keep negations, numbers, units, paths and code exact.
+3. **Conventional Commits.** One-line subject `type(scope): summary`. Body only when the why is not obvious.
+4. **Minimum code that works.** First rung that holds: not needed → already in the codebase → standard library → platform feature → installed dependency → one line → smallest implementation.
 6. **Never cut** trust-boundary validation, error handling, security or accessibility to save lines.
 7. **One small test** for any logic with a branch, loop, parser or security impact.
 8. **Deliberate shortcuts** carry a `shortcut:` comment with a revisit trigger.
