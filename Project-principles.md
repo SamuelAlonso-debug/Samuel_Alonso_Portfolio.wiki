@@ -61,4 +61,4 @@ Direction "scroll story": the person and the work lead, told as one continuous s
 | LCP · CLS · TBT                       | ≤1.8 s · ≤0.05 · ≤100 ms | CI                                                                                       |
 | axe violations (WCAG 2.2 AA)          | 0                        | CI                                                                                       |
 | Security headers (MDN Observatory)    | A+                       | After each deploy                                                                        |
-| JS per page (gzip) · home page weight | ≤20 KB · ≤400 KB         | Not yet ([#45](https://github.com/SamuelAlonso-debug/Samuel_Alonso_Portfolio/issues/45)) |
+| JS per page (gzip) · home page weight | ≤20 KB · ≤400 KB         | CI                                                                                       |
