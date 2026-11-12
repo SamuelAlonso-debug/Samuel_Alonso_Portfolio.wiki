@@ -27,9 +27,8 @@ Pinned: 12.18.0 in `packageManager`.
 
 ### Exceptions (each with date, reason, review)
 
-- **`trustPolicyExclude: chromium-bidi@157.0.8090-0`.** ≤13.x shipped from GitHub Actions with SLSA provenance; Chromium-aligned versions are published by Google's `chrome-devtools-npm` account without it. Pinned by `puppeteer-core` (lighthouse → @lhci/cli). CI-only, in a job with no secrets. `trustPolicyExcludePrune` drops the exception once unused.
-- **`auditConfig.ignoreGhsas`:** basic-ftp (via @lhci/cli; CI never uses FTP) and minimatch (via eslint; patterns are ours). Both unreachable dev dependencies. Review: 2027-02-01.
-- **`overrides` @emnapi/core and @emnapi/runtime → 1.11.3.** pnpm resolved an incompatible 2.x beta that broke `astro check`.
+- **`trustPolicyExclude: chromium-bidi@157.0.8090-0`.** ≤13.x shipped from GitHub Actions with SLSA provenance; Chromium-aligned versions are published by Google's `chrome-devtools-npm` account without it. Pinned by `puppeteer-core` (lighthouse → @lhci/cli). CI-only, in a job with no secrets. Still needed 2026-11-12 (puppeteer-core 25.17.0). `trustPolicyExcludePrune` drops the exception once unused.
+- **`auditConfig.ignoreGhsas`:** basic-ftp (via @lhci/cli; CI never uses FTP) and minimatch (via eslint; patterns are ours). Both unreachable dev dependencies; neither fix is adopted upstream (re-checked 2026-11-12). Review: 2027-05-01.
 
 ### CI and deploy
 
@@ -55,4 +54,4 @@ With `packageManager` pinned, pnpm 12 writes a **two-document YAML lockfile**. G
 ## Revisit when
 
 - GitHub parses two-document lockfiles (then drop the weekly audit).
-- Exception review date: 2027-02-01.
+- Exception review date: 2027-05-01. The @emnapi overrides were removed 2026-11-12 (astro2tsx 0.1.4 pins one line).
