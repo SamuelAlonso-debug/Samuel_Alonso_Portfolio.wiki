@@ -19,7 +19,7 @@ No issues. Each one unblocks the repo work in brackets.
 | Phase | Task                                                  | Unblocks                    |
 | ----- | ----------------------------------------------------- | --------------------------- |
 | F0    | Email Routing on the custom domain                    | Contact form (#39)          |
-| F0    | Cal.com booking link                                  | Contact form fallback (#39) |
+| F0    | Cal.com booking link, set as the `PUBLIC_BOOKING_URL` build variable | Contact scene and "Agendar llamada" (#65), contact form fallback (#39) |
 | F1    | Positioning workshop (six questions, headline ES/EN)  | Cases (#28), home copy      |
 | F1    | 3–5 testimonials with written consent                 | Cases (#28), testimonials   |
 | F1    | Anonymized process artifacts with written approval    | Case evidence (#28)         |
