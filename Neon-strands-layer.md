@@ -40,7 +40,7 @@ Cases use coral, not orange: amber stays reserved for the primary action.
 
 **Budgets:**
 
-- Layer JS ≤ 5 KB gzip. Home stays inside the 20 KB per-page JS budget.
+- Layer JS ≤ 6 KB gzip, loaded on idle as its own chunk. Home stays inside the 20 KB per-page JS budget.
 - Desktop 1920×1080: frame stats within noise of no layer. GPU ≤ 1 ms per frame on an integrated GPU.
 - Phone 390×844 DPR 3, CPU ×4: janky frames (> 17 ms) within 5 points of no layer.
 - Smooth on a real iPhone.
@@ -51,7 +51,7 @@ The home tells one story on scroll. A continuous light strand ties the scenes to
 
 ## Options considered
 
-- **Hand-written WebGL2 fragment shader.** One full-screen triangle, ~4–5 KB gzip. Desktop: +0.6 ms JS, 0.1–0.4 ms GPU per frame.
+- **Hand-written WebGL2 fragment shader.** One full-screen triangle, ~6 KB gzip with all seven scenes, the lane and the light theme. Desktop: +0.6 ms JS, 0.1–0.4 ms GPU per frame.
 - three.js or OGL. Do not fit the 20 KB per-page JS budget.
 - Canvas 2D. 22% janky frames on desktop, 60% on phones.
 - SVG paths. 29% / 41% janky frames.
