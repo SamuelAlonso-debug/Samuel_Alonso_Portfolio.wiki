@@ -16,7 +16,7 @@ The person and the work lead. One continuous story on native scroll: who Samuel 
 | About        | 24-hour dial: Querétaro time and working hours (Mon–Fri 9:00–18:00). The arc draws and the hand sweeps once                                       | Static dial                                        |
 | How I work   | Petrol field. Engagement rows enter once: opacity, 4 px blur, 24 px                                                                               | Visible                                            |
 | Testimonials | One quote leaves as the next arrives                                                                                                              | Stacked                                            |
-| Contact      | Ink field rises with a curve that flattens. Magnetic call button                                                                                  | No curve                                           |
+| Contact      | Neon strands ring the magnetic call button; glass lane under text ([Neon strands layer](Neon-strands-layer))                                       | No strands                                         |
 
 - **Color:** ink, paper and petrol are full color fields. The page tone follows the section at mid-screen. Amber marks only the primary action, one per view: the nav CTA turns neutral while another primary action is on screen. Case backdrops use palette surfaces (petrol, mist, ink). Status hues stay ≥15° from amber and carry shape + label.
 - **Type:** A/B spike unchanged. Display weights 650–700 with negative tracking. Mono only inside product screens.

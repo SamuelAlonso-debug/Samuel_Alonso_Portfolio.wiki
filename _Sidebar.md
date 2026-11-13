@@ -18,6 +18,7 @@
 - [Verifiable evidence](Verifiable-evidence-for-cases)
 - [Brand theme](Brand-theme-with-Tailwind)
 - [Design direction](Scroll-story-design-direction)
+- [Neon strands layer](Neon-strands-layer)
 - [Quality tooling](Quality-tooling)
 - [Public repository](Public-repository-with-rulesets)
 - [Code-only repository](Code-only-repository-and-PR-size-limit)

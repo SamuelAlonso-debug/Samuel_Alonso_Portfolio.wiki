@@ -31,6 +31,7 @@ New or changed requirements start as an issue with the **Requirement** form. The
 | [Verifiable evidence for cases](Verifiable-evidence-for-cases) | The build rejects a case without evidence or consent           | Accepted                                      |
 | [Brand theme with Tailwind](Brand-theme-with-Tailwind)         | Tailwind 4 with the theme reset to brand tokens                | Accepted                                      |
 | [Scroll story design direction](Scroll-story-design-direction) | Person and work first, continuous scroll story, A/B type spike | Accepted by the owner · 5-second test pending |
+| [Neon strands layer](Neon-strands-layer) | WebGL2 light strands behind the home, glass lane in contact | Accepted · to build in F4 |
 | [Spec sheet design direction](Spec-sheet-design-direction)     | First F2 direction                                             | Superseded                                    |
 
 ## Quality and process
